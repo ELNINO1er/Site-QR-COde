@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="QR Restaurant aide les restaurants, maquis, fast-foods et cafes a prendre les commandes par QR code, gerer la cuisine, la caisse, les stocks et les statistiques en local.">
+  <meta name="theme-color" content="#38bdf8">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="QR Restaurant - Solution moderne pour restaurants">
+  <meta property="og:description" content="Menu digital, commandes par QR code, ecran cuisine, caisse, stocks et statistiques pour restaurants.">
+  <meta property="og:image" content="assets/img/og-image.svg">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="QR Restaurant">
+  <meta name="twitter:description" content="La solution QR code locale pour moderniser le service au restaurant.">
+  <meta name="twitter:image" content="assets/img/og-image.svg">
+  <title>QR Restaurant - La solution moderne pour votre restaurant</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <svg aria-hidden="true" class="icon-sprite" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="icon-qr" viewBox="0 0 24 24"><path d="M3 3h7v7H3V3Zm2 2v3h3V5H5Zm9-2h7v7h-7V3Zm2 2v3h3V5h-3ZM3 14h7v7H3v-7Zm2 2v3h3v-3H5Zm10-2h2v2h-2v-2Zm4 0h2v4h-2v-4Zm-6 4h4v2h-2v2h-2v-4Zm6 2h2v2h-2v-2Z"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m9.2 16.6-4.1-4.1-1.8 1.8 5.9 5.9L21 8.4l-1.8-1.8-10 10Z"/></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 .1 0H12Zm1 11.2 4.2 2.5-1 1.7-5.2-3.1V6h2v7.2Z"/></symbol>
+    <symbol id="icon-target" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10h-2a8 8 0 1 1-8-8V2Zm0 5a5 5 0 1 0 5 5h-2a3 3 0 1 1-3-3V7Zm9.7-4.7-4 4V4h-2v5.7L10.6 15 12 16.4l5.3-5.1H23v-2h-2.3l4-4-3-3Z"/></symbol>
+    <symbol id="icon-chart" viewBox="0 0 24 24"><path d="M4 19h16v2H2V3h2v16Zm3-2V9h3v8H7Zm5 0V5h3v12h-3Zm5 0v-6h3v6h-3Z"/></symbol>
+    <symbol id="icon-lock" viewBox="0 0 24 24"><path d="M17 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h2V7a5 5 0 0 1 10 0v2Zm-8 0h6V7a3 3 0 0 0-6 0v2Zm2 5v4h2v-4h-2Z"/></symbol>
+    <symbol id="icon-server" viewBox="0 0 24 24"><path d="M4 3h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm0 11h16a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2Zm2-7h2v2H6V7Zm0 10h2v2H6v-2Z"/></symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24"><path d="M8 7h11a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Zm0 2v11h11V9H8ZM3 4a2 2 0 0 1 2-2h11v2H5v11H3V4Z"/></symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M6.6 2.5 10 5.9 7.8 9c1.1 2.2 3 4.1 5.2 5.2l3.1-2.2 3.4 3.4-1.6 4.2c-.3.8-1.1 1.3-2 1.2C8.8 20.1 3.9 15.2 3.2 8.1c-.1-.9.4-1.7 1.2-2l4.2-1.6Z"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm0 3v.4l8 5 8-5V7l-8 5-8-5Zm0 3v8h16v-8l-8 5-8-5Z"/></symbol>
+    <symbol id="icon-user" viewBox="0 0 24 24"><path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5Zm0 2c-4.4 0-8 2.2-8 5v1h16v-1c0-2.8-3.6-5-8-5Z"/></symbol>
+  </svg>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="#top" aria-label="QR Restaurant accueil">
+        <span class="logo-icon"><svg><use href="#icon-qr"></use></svg></span>
+        QR Restaurant
+      </a>
+      <a href="#contact" class="nav-cta">Demander une demo</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Solution moderne pour restaurants africains
+        </div>
+        <h1>Vos clients commandent en un scan.<br><span class="highlight">Vous gerez tout en temps reel.</span></h1>
+        <p>Une plateforme simple, locale et fiable pour remplacer les menus papier, accelerer le service et garder le controle sur vos commandes, stocks et paiements.</p>
+        <div class="cta-group">
+          <a href="#contact" class="btn-primary">Demander une demo gratuite</a>
+          <a href="#how" class="btn-secondary">Voir comment ca marche</a>
+        </div>
+        <div class="hero-trust" aria-label="Avantages principaux">
+          <span><svg><use href="#icon-check"></use></svg> Installation locale</span>
+          <span><svg><use href="#icon-check"></use></svg> Sans application client</span>
+          <span><svg><use href="#icon-check"></use></svg> Formation incluse</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="problems reveal">
+      <div class="section-header">
+        <span class="section-tag">Problemes courants</span>
+        <h2>Ce qui ralentit votre service aujourd'hui</h2>
+        <p>Les restaurants perdent du temps et de l'argent sur des details qui peuvent etre automatises.</p>
+      </div>
+      <div class="problem-grid">
+        <article class="problem-card"><span class="card-icon"><svg><use href="#icon-clock"></use></svg></span><h3>Attente trop longue</h3><p>Les clients attendent qu'un serveur soit disponible pour commander.</p></article>
+        <article class="problem-card"><span class="card-icon"><svg><use href="#icon-target"></use></svg></span><h3>Erreurs de commande</h3><p>Une commande mal entendue finit souvent en plat refait ou client decu.</p></article>
+        <article class="problem-card"><span class="card-icon"><svg><use href="#icon-chart"></use></svg></span><h3>Stocks peu visibles</h3><p>Les plats epuises restent parfois proposes trop longtemps.</p></article>
+        <article class="problem-card"><span class="card-icon"><svg><use href="#icon-server"></use></svg></span><h3>Coordination difficile</h3><p>Cuisine, salle et caisse travaillent avec des informations dispersees.</p></article>
+      </div>
+    </section>
+
+    <section class="solution reveal">
+      <div class="solution-card">
+        <span class="qr-icon"><svg><use href="#icon-qr"></use></svg></span>
+        <h2>Une plateforme tout-en-un, pensee pour vous</h2>
+        <p>Chaque table a son QR code. Le client commande depuis son telephone, la cuisine recoit instantanement la commande, la caisse suit le paiement et l'administrateur pilote l'activite.</p>
+      </div>
+    </section>
+
+    <section class="how reveal" id="how">
+      <div class="section-header">
+        <span class="section-tag">Fonctionnement</span>
+        <h2>Simple pour vos clients, clair pour vos equipes</h2>
+      </div>
+      <div class="steps">
+        <article class="step"><span>1</span><h3>Scan de la table</h3><p>Le client scanne le QR code et arrive directement sur le menu de votre restaurant.</p></article>
+        <article class="step"><span>2</span><h3>Commande envoyee</h3><p>Il choisit ses plats et valide. La table est identifiee automatiquement.</p></article>
+        <article class="step"><span>3</span><h3>Cuisine informee</h3><p>La commande apparait sur l'ecran cuisine, avec statut et priorite.</p></article>
+        <article class="step"><span>4</span><h3>Caisse organisee</h3><p>L'addition est prete, les ventes et les stocks restent a jour.</p></article>
+      </div>
+    </section>
+
+    <section class="benefits reveal">
+      <div class="section-header">
+        <span class="section-tag">Benefices</span>
+        <h2>Ce que vous gagnez vraiment</h2>
+        <p>Des resultats concrets que vous pouvez observer des la premiere semaine.</p>
+      </div>
+      <div class="benefit-grid">
+        <article class="benefit-card"><span class="card-icon"><svg><use href="#icon-clock"></use></svg></span><h3>Service plus rapide</h3><p>Les commandes arrivent instantanement en cuisine.</p></article>
+        <article class="benefit-card"><span class="card-icon"><svg><use href="#icon-target"></use></svg></span><h3>Moins d'erreurs</h3><p>Le client choisit lui-meme, avec moins de quiproquos.</p></article>
+        <article class="benefit-card"><span class="card-icon"><svg><use href="#icon-server"></use></svg></span><h3>Meilleure organisation</h3><p>Cuisine, salle et caisse consultent la meme information.</p></article>
+        <article class="benefit-card"><span class="card-icon"><svg><use href="#icon-chart"></use></svg></span><h3>Decisions chiffrees</h3><p>Plats les plus vendus, heures de pointe et recettes deviennent visibles.</p></article>
+      </div>
+    </section>
+
+    <section class="features reveal">
+      <div class="section-header">
+        <span class="section-tag">Fonctionnalites</span>
+        <h2>Tout ce dont votre restaurant a besoin</h2>
+        <p>Une solution pour restaurants, maquis, fast-foods, cafes, lounges et hotels.</p>
+      </div>
+      <div class="feat-grid">
+        <div class="feat"><svg><use href="#icon-check"></use></svg><div><strong>QR code unique par table</strong><span>Identification automatique de la table</span></div></div>
+        <div class="feat"><svg><use href="#icon-check"></use></svg><div><strong>Menu digital illustre</strong><span>Photos, prix et descriptions modifiables</span></div></div>
+        <div class="feat"><svg><use href="#icon-check"></use></svg><div><strong>Commande depuis le telephone</strong><span>Sans application a telecharger</span></div></div>
+        <div class="feat"><svg><use href="#icon-check"></use></svg><div><strong>Suivi en temps reel</strong><span>Statut de chaque commande visible</span></div></div>
+        <div class="feat"><svg><use href="#icon-check"></use></svg><div><strong>Ecran cuisine dedie</strong><span>Les cuisiniers voient tout en direct</span></div></div>
+        <div class="feat"><svg><use href="#icon-check"></use></svg><div><strong>Gestion de caisse</strong><span>Additions et confirmation de paiement</span></div></div>
+        <div class="feat"><svg><use href="#icon-check"></use></svg><div><strong>Gestion des stocks</strong><span>Suivi automatique des quantites</span></div></div>
+        <div class="feat"><svg><use href="#icon-check"></use></svg><div><strong>Comptes par role</strong><span>Admin, serveur, cuisine et caisse</span></div></div>
+        <div class="feat"><svg><use href="#icon-check"></use></svg><div><strong>Multi-restaurants</strong><span>Super Admin pour plusieurs sites</span></div></div>
+        <div class="feat"><svg><use href="#icon-check"></use></svg><div><strong>Exports CSV</strong><span>Donnees utilisables pour votre comptabilite</span></div></div>
+      </div>
+    </section>
+
+    <section class="security reveal">
+      <div class="section-header">
+        <span class="section-tag">Securite & donnees</span>
+        <h2>Vos donnees restent protegees</h2>
+        <p>La solution est pensee pour fonctionner localement, avec des droits clairs et des sauvegardes.</p>
+      </div>
+      <div class="security-grid">
+        <article class="sec-item"><span class="card-icon"><svg><use href="#icon-lock"></use></svg></span><h3>Acces par role</h3><p>Chaque utilisateur accede seulement aux fonctions utiles a son poste.</p></article>
+        <article class="sec-item"><span class="card-icon"><svg><use href="#icon-server"></use></svg></span><h3>Installation locale</h3><p>Vos donnees restent dans votre restaurant, sans dependance permanente a internet.</p></article>
+        <article class="sec-item"><span class="card-icon"><svg><use href="#icon-chart"></use></svg></span><h3>Exports & restauration</h3><p>Les donnees peuvent etre exportees et restaurees en cas de besoin.</p></article>
+      </div>
+    </section>
+
+    <section class="offer reveal">
+      <div class="section-header">
+        <span class="section-tag">Notre offre</span>
+        <h2>Installation locale tout compris</h2>
+      </div>
+      <div class="offer-card">
+        <div class="offer-tag">Recommande pour les petits et moyens restaurants</div>
+        <h2>Une installation, votre restaurant equipe</h2>
+        <p>Nous installons, configurons les QR codes, formons votre equipe et activons les sauvegardes.</p>
+        <div class="offer-list">
+          <div><svg><use href="#icon-check"></use></svg><span>Installation sur place</span></div>
+          <div><svg><use href="#icon-check"></use></svg><span>Creation des QR codes</span></div>
+          <div><svg><use href="#icon-check"></use></svg><span>Menu personnalise</span></div>
+          <div><svg><use href="#icon-check"></use></svg><span>Formation de l'equipe</span></div>
+          <div><svg><use href="#icon-check"></use></svg><span>Sauvegardes activees</span></div>
+          <div><svg><use href="#icon-check"></use></svg><span>Accompagnement apres installation</span></div>
+        </div>
+        <a href="#contact" class="btn-primary">Demander un devis personnalise</a>
+      </div>
+    </section>
+
+    <section class="faq reveal">
+      <div class="section-header">
+        <span class="section-tag">Questions frequentes</span>
+        <h2>Vous vous demandez peut-etre...</h2>
+      </div>
+      <div class="faq-list">
+        <article class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-1">Faut-il une connexion internet permanente ? <span>+</span></button></h3><div class="faq-a" id="faq-1">Non. L'installation locale fonctionne sur votre propre reseau, sans internet permanent.</div></article>
+        <article class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-2">Mes serveurs vont-ils etre remplaces ? <span>+</span></button></h3><div class="faq-a" id="faq-2">Non. L'application les aide a travailler plus vite et a se concentrer sur l'accueil et le service.</div></article>
+        <article class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-3">Et les clients peu a l'aise avec le telephone ? <span>+</span></button></h3><div class="faq-a" id="faq-3">Vos serveurs peuvent toujours prendre la commande et la saisir eux-memes dans le systeme.</div></article>
+        <article class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-4">Combien de temps prend l'installation ? <span>+</span></button></h3><div class="faq-a" id="faq-4">En general, une journee suffit pour installer, configurer et former votre equipe.</div></article>
+        <article class="faq-item"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-5">Puis-je gerer plusieurs restaurants ? <span>+</span></button></h3><div class="faq-a" id="faq-5">Oui. Une fonction Super Admin permet de superviser plusieurs etablissements.</div></article>
+      </div>
+    </section>
+
+    <section class="cta-final reveal" id="contact">
+      <div class="section-header">
+        <span class="section-tag">Contact</span>
+        <h2>Pret a transformer votre restaurant ?</h2>
+        <p>Demandez votre demo gratuite. Nous revenons vers vous avec une proposition adaptee.</p>
+      </div>
+      <div class="contact-layout">
+        <form class="contact-form" id="contactForm" novalidate>
+          <label>Nom complet<input type="text" name="name" autocomplete="name" required minlength="2"></label>
+          <label>Restaurant<input type="text" name="restaurant" autocomplete="organization" required minlength="2"></label>
+          <label>Telephone<input type="tel" name="phone" autocomplete="tel" required pattern="^[+0-9\\s().-]{7,}$"></label>
+          <label>Email<input type="email" name="email" autocomplete="email"></label>
+          <label>Besoin<textarea name="message" rows="4" placeholder="Nombre de tables, ville, besoin principal..."></textarea></label>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          <button class="btn-primary" type="submit">Envoyer la demande</button>
+        </form>
+        <aside class="contact-card">
+          <h3>Contact direct</h3>
+          <a href="tel:+000000000000"><svg><use href="#icon-phone"></use></svg> +00 00 00 00 00 00</a>
+          <a href="mailto:contact@qr-restaurant.local"><svg><use href="#icon-mail"></use></svg> contact@qr-restaurant.local</a>
+          <a href="https://wa.me/000000000000?text=Bonjour%2C%20je%20souhaite%20une%20demo%20QR%20Restaurant" rel="noopener"><svg><use href="#icon-user"></use></svg> WhatsApp</a>
+          <p>Sans engagement. Reponse sous 24h. Devis adapte a votre restaurant.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="short-version reveal">
+      <div class="section-header">
+        <span class="section-tag">Version courte</span>
+        <h2>Pour vos affiches & WhatsApp</h2>
+        <p>Le pitch condense, pret a partager.</p>
+      </div>
+      <div class="short-card">
+        <h3>QR Restaurant</h3>
+        <p class="sub">Le futur du service au restaurant</p>
+        <div class="pitch" id="pitchText">
+Vos clients scannent le QR code de leur table, consultent le menu et commandent depuis leur telephone.
+
+- Service plus rapide
+- Moins d'erreurs en cuisine
+- Caisse organisee automatiquement
+- Stocks a jour en temps reel
+- Image moderne et professionnelle
+
+Installation locale accessible pour maquis, fast-foods, cafes, lounges et hotels.
+Demandez votre demo gratuite des aujourd'hui.
+        </div>
+        <button class="copy-btn" type="button" id="copyPitch"><svg><use href="#icon-copy"></use></svg> Copier le texte</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="logo footer-logo">
+      <span class="logo-icon"><svg><use href="#icon-qr"></use></svg></span>
+      QR Restaurant
+    </div>
+    <p>La solution moderne pour gerer votre restaurant simplement.</p>
+    <p class="footer-copy">Copyright 2026 QR Restaurant - Tous droits reserves</p>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
